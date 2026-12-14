@@ -45,7 +45,7 @@ export default function ProductDetail() {
       <img
         src={product.image || 'https://placehold.co/600x400?text=No+image'}
         alt={product.name}
-        className="w-full rounded-md object-cover"
+        className="w-full rounded-md bg-white object-contain"
       />
       <div className="space-y-4">
         <p className="text-sm text-gray-500">{product.category?.name}</p>

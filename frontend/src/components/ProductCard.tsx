@@ -9,7 +9,7 @@ export default function ProductCard({ product }: { product: Product }) {
         <img
           src={product.image || 'https://placehold.co/600x400?text=No+image'}
           alt={product.name}
-          className="h-40 w-full object-cover"
+          className="h-48 w-full bg-white object-contain p-3"
         />
         {product.stock === 0 && (
           <span className="absolute left-2 top-2 rounded bg-red-600 px-2 py-0.5 text-xs font-medium text-white">
